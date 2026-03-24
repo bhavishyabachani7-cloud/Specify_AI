@@ -1,0 +1,6 @@
+flask
+gunicorn
+pytesseract
+gTTS
+PyPDF2
+Pillow
